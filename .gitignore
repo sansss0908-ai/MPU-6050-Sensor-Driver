@@ -1,0 +1,14 @@
+# STM32 Build Artifacts
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.su
+
+# IDE metadata
+.settings/
+.cache/
